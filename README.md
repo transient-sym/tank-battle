@@ -4,7 +4,7 @@
 
 ## 🚀 在线试玩
 
-GitHub Pages 地址：https://你的用户名.github.io/tank-battle
+GitHub Pages 地址：https://transient-sym.github.io/tank-battle
 
 ## 🎯 游戏玩法
 
